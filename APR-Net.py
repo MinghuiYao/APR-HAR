@@ -35,7 +35,7 @@ class APR_Net(nn.Module):
 
     def forward(self, x):
         '''
-            x.shape: [b, c, series, modal]22
+            x.shape: [b, c, series, modal]
         '''
         x = self.layer(x)
         x = self.ada_pool(x)
