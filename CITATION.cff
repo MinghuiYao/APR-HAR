@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "APR-HAR: Adaptive Point Representations for Sensor-Based Human Activity Recognition"
+type: software
+authors:
+  - family-names: Yao
+    given-names: Minghui
+repository-code: "https://github.com/MinghuiYao/APR-HAR"
+url: "https://github.com/MinghuiYao/APR-HAR"
+version: 0.2.0
+date-released: 2024-07-03
